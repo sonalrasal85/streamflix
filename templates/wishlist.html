@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My List</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body style="background:#111;color:white;padding:40px;">
+
+<h1>❤️ My List</h1>
+
+{% if movies %}
+
+{% for movie in movies %}
+
+<div style="margin-bottom:30px;">
+
+<img src="{{ movie.poster }}" width="250">
+
+<h2>{{ movie.title }}</h2>
+
+<p>{{ movie.category }}</p>
+
+<p>⭐ {{ movie.rating }}</p>
+
+</div>
+
+{% endfor %}
+
+{% else %}
+
+<h2>No Movies Added Yet.</h2>
+
+{% endif %}
+
+<a href="/">⬅ Back Home</a>
+
+</body>
+</html>

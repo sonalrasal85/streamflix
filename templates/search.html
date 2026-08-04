@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search - StreamFlix</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body style="background:#111;color:white;font-family:Arial;padding:40px;">
+
+<h1>Search Results</h1>
+
+{% if movies %}
+    {% for movie in movies %}
+        <div style="background:#222;padding:20px;margin:20px 0;border-radius:10px;">
+            <img src="{{ movie.poster }}" width="300">
+            <h2>{{ movie.title }}</h2>
+            <p>{{ movie.category }} | ⭐ {{ movie.rating }} | {{ movie.year }}</p>
+            <p>{{ movie.description }}</p>
+        </div>
+    {% endfor %}
+{% else %}
+    <h2>No movies found.</h2>
+{% endif %}
+
+<a href="/movie/{{ movie.id }}">
+    <button>
+        View Details
+    </button>
+</a>
+<a href="/" style="color:red;">⬅ Back to Home</a>
+
+</body>
+</html>

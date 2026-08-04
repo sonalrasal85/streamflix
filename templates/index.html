@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            STREAMFLIX
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li><a href="#">My List</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <form action="/search" method="GET">
+    <input type="text" name="q" placeholder="Search movies">
+</form>
+
+<a href="/login">
+    <button class="login-btn">Login</button>
+</a>
+
+</div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <img src="https://streamflix-sonal-2026.s3.ap-south-1.amazonaws.com/hero.png"
+         class="hero-banner"
+         alt="StreamFlix Hero">
+
+    <div class="hero-content">
+        <h1>Unlimited Movies, TV Shows & More</h1>
+        <p>Built on AWS Cloud using Flask</p>
+        <button class="watch-btn">Watch Now</button>
+    </div>
+</section>
+
+    <!-- Trending Now -->
+
+    <section class="movies">
+
+        <h2>Trending Now</h2>
+
+        <div class="movie-row">
+
+            <div class="card">
+                <div class="poster">🎬</div>
+                <h3>Action Collection</h3>
+                <p>120+ Titles</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <div class="poster">🔥</div>
+                <h3>Trending Series</h3>
+                <p>85 Episodes</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <div class="poster">🚀</div>
+                <h3>Sci-Fi Collection</h3>
+                <p>50+ Movies</p>
+                <button>Explore</button>
+            </div>
+
+            <div class="card">
+                <div class="poster">😂</div>
+                <h3>Comedy Shows</h3>
+                <p>90+ Shows</p>
+                <button>Explore</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Featured -->
+
+    <section class="featured">
+
+        <h2>Featured This Week</h2>
+
+        <div class="featured-box">
+
+            <h1>Cloud Originals</h1>
+
+            <p>
+                Experience smooth streaming powered by AWS Cloud,
+                Flask and Linux.
+            </p>
+
+            <button>
+                Start Watching
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 StreamFlix | Built with Flask & AWS EC2
+        </p>
+
+    </footer>
+
+</body>
+</html>
